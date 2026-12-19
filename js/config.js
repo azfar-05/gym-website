@@ -224,7 +224,7 @@ const CONFIG = {
     heading: "Book your free trial class",
     subtext:
       "Fill in your details and we'll confirm your slot on WhatsApp. No payment, no pressure.",
-    timeSlots: ["Morning (6:00 AM – 10:00 AM)", "Evening (5:00 PM – 9:00 PM)"],
+    timeSlots: ["Morning (6 AM – 10 AM)", "Evening (5 PM – 9 PM)"],
     goals: ["Lose weight", "Build muscle", "Get fitter overall", "Just exploring"],
   },
 
