@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment
+.env
+.env.*
+
+# Dependencies and tooling
+node_modules/
+.vercel/
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local agent instructions (kept out of the repo)
+AGENTS.md
