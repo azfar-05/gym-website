@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Title and description are replaced from js/config.js on load -->
+  <title>Gym</title>
+  <meta name="description" content="" />
+  <meta name="theme-color" content="#0b0b0d" />
+
+  <!-- Google Fonts: Anton for headings, Inter for body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a class="logo" href="#top" data-logo aria-label="Home"></a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#classes">Classes</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm navbar__cta" href="#plans">Join Now</a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero__bg" data-hero-bg aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="eyebrow reveal" data-hero-eyebrow></p>
+        <h1 class="hero__title reveal" id="heroTitle" data-hero-title></h1>
+        <p class="hero__sub reveal" data-hero-sub></p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary btn--lg" href="#plans" data-hero-primary></a>
+          <a class="btn btn--ghost btn--lg" href="#trial" data-hero-secondary></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS STRIP ============ -->
+    <section class="stats" aria-label="Gym in numbers">
+      <div class="container stats__grid" data-stats></div>
+    </section>
+
+    <!-- ============ PLANS ============ -->
+    <section class="section" id="plans" aria-labelledby="plansTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Membership</p>
+          <h2 class="section__title" id="plansTitle">Pick your plan</h2>
+          <p class="section__sub">Simple pricing. No joining-fee surprises. Tap a plan to enquire on WhatsApp.</p>
+        </header>
+        <div class="plans" data-plans></div>
+      </div>
+    </section>
+
+    <!-- ============ TIMETABLE ============ -->
+    <section class="section section--alt" id="classes" aria-labelledby="classesTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Weekly timetable</p>
+          <h2 class="section__title" id="classesTitle">Find your class</h2>
+          <p class="section__sub">Pick a day to see what's on.</p>
+        </header>
+        <div class="tabs reveal">
+          <div class="tabs__list" role="tablist" aria-label="Days of the week" data-day-tabs></div>
+          <div class="tabs__panel" role="tabpanel" tabindex="0" id="dayPanel" data-day-panel></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAINERS ============ -->
+    <section class="section" id="trainers" aria-labelledby="trainersTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Coaches</p>
+          <h2 class="section__title" id="trainersTitle">Meet your trainers</h2>
+        </header>
+        <div class="trainers" data-trainers></div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section--alt" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Inside the gym</p>
+          <h2 class="section__title" id="galleryTitle">Gallery</h2>
+        </header>
+        <div class="gallery" data-gallery></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Member stories</p>
+          <h2 class="section__title" id="reviewsTitle">What members say</h2>
+        </header>
+        <div class="testimonials" data-testimonials></div>
+      </div>
+    </section>
+
+    <!-- ============ FREE TRIAL FORM ============ -->
+    <section class="section section--alt" id="trial" aria-labelledby="trialTitle">
+      <div class="container trial">
+        <div class="trial__intro reveal">
+          <p class="eyebrow">First class free</p>
+          <h2 class="section__title" id="trialTitle" data-trial-heading></h2>
+          <p class="section__sub" data-trial-sub></p>
+        </div>
+
+        <!-- No backend: submitting opens WhatsApp with these details prefilled -->
+        <form class="form reveal" id="trialForm" novalidate>
+          <div class="form__row">
+            <label for="fName">Your name</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required />
+            <p class="form__error" id="fNameError" aria-live="polite"></p>
+          </div>
+
+          <div class="form__row">
+            <label for="fPhone">Phone number</label>
+            <div class="input-prefix">
+              <span aria-hidden="true">+91</span>
+              <input id="fPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile number" maxlength="10" required aria-describedby="fPhoneError" />
+            </div>
+            <p class="form__error" id="fPhoneError" aria-live="polite"></p>
+          </div>
+
+          <div class="form__grid">
+            <div class="form__row">
+              <label for="fClass">Class</label>
+              <select id="fClass" name="class" data-class-options></select>
+            </div>
+            <div class="form__row">
+              <label for="fDay">Preferred day</label>
+              <select id="fDay" name="day" data-day-options></select>
+            </div>
+          </div>
+
+          <div class="form__grid">
+            <div class="form__row">
+              <label for="fTime">Preferred time</label>
+              <select id="fTime" name="time" data-time-options></select>
+            </div>
+            <div class="form__row">
+              <label for="fGoal">Your goal</label>
+              <select id="fGoal" name="goal" data-goal-options></select>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--lg btn--block" type="submit">
+            Book on WhatsApp
+          </button>
+          <p class="form__note">Opens WhatsApp with your details filled in. Nothing is stored on this site.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" aria-labelledby="faqTitle">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <p class="eyebrow">Questions</p>
+          <h2 class="section__title" id="faqTitle">Frequently asked</h2>
+        </header>
+        <div class="faq reveal" data-faq></div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION & HOURS ============ -->
+    <section class="section section--alt" id="visit" aria-labelledby="visitTitle">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2 class="section__title" id="visitTitle">Location &amp; hours</h2>
+        </header>
+        <div class="visit">
+          <div class="card visit__card reveal">
+            <h3 class="card__title">Address</h3>
+            <address data-address></address>
+            <div class="visit__actions">
+              <a class="btn btn--primary" data-maps-link target="_blank" rel="noopener">Open in Google Maps</a>
+              <a class="btn btn--ghost" data-wa-general target="_blank" rel="noopener">Message us</a>
+            </div>
+          </div>
+          <div class="card visit__card reveal">
+            <h3 class="card__title">Opening hours</h3>
+            <dl class="hours" data-hours></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo" href="#top" data-logo aria-label="Back to top"></a>
+        <p class="footer__tagline" data-tagline></p>
+      </div>
+      <ul class="footer__contact" data-footer-contact></ul>
+    </div>
+    <div class="container footer__bottom">
+      <p data-copyright></p>
+      <!-- Demo credit line (number set in config.credit) -->
+      <p class="credit">
+        <span data-credit-text></span> ·
+        <a data-credit-link target="_blank" rel="noopener"></a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY WHATSAPP BUTTON ============ -->
+  <a class="wa-float" data-wa-general target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.9-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 10 9.9 5.2 16 5.2S27 10 27 15.9 22.1 26.4 16 26.4zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.3z"/>
+    </svg>
+  </a>
+
+  <!-- config.js must load before main.js -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
