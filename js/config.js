@@ -70,7 +70,8 @@ const CONFIG = {
       "Serious equipment, coaches who know your name, and classes that push you further. Your first class is on us.",
     primaryButton: "Join now",
     secondaryButton: "Free trial class",
-    image: "", // e.g. "images/hero.jpg"
+    image: "images/hero.jpg",
+    imagePosition: "center 65%",
   },
 
   // ---------- Stats strip (fictional demo numbers) ----------
@@ -169,7 +170,9 @@ const CONFIG = {
       role: "Head Strength Coach",
       bio: "Specialises in powerlifting and helping beginners lift with confident, safe technique.",
       specialties: ["Powerlifting", "Strength"],
-      image: "", // e.g. "images/trainer-1.jpg"
+      image: "images/trainer-1.jpg",
+      imageAlt: "Rohan Shetty holding a pair of hex dumbbells on the gym floor",
+      imagePosition: "center 18%",
     },
     {
       name: "Sneha D'Souza",
@@ -183,18 +186,20 @@ const CONFIG = {
       role: "Functional & Boxing Coach",
       bio: "Builds real-world strength, mobility and conditioning with functional and boxing drills.",
       specialties: ["Functional", "Boxing", "Mobility"],
-      image: "",
+      image: "images/trainer-3.jpg",
+      imageAlt: "Arjun Kamath in a black cap holding dumbbells near the cable rack",
+      imagePosition: "center 20%",
     },
   ],
 
   // ---------- Gallery (6 slots) ----------
   gallery: [
-    { label: "Free weights floor", alt: "Free weights area with racks of dumbbells", image: "" },
-    { label: "Squat racks", alt: "Row of squat racks and barbells", image: "" },
-    { label: "Group class studio", alt: "Group class in the studio", image: "" },
-    { label: "Cardio zone", alt: "Treadmills and bikes in the cardio zone", image: "" },
-    { label: "Boxing corner", alt: "Punching bags in the boxing corner", image: "" },
-    { label: "Locker rooms", alt: "Clean locker room area", image: "" },
+    { label: "Free weights floor", alt: "Close-up of cast-iron weight plates racked beside a flat bench", image: "images/gallery-1.jpg", position: "center center" },
+    { label: "Squat racks", alt: "Power rack with adjustable bench, barbell plates and a dumbbell rack behind", image: "images/gallery-2.jpg", position: "center 45%" },
+    { label: "Group class studio", alt: "Coach spotting a lifter during an incline dumbbell bench press", image: "images/gallery-3.jpg", position: "center 12%" },
+    { label: "Cardio zone", alt: "Stationary bikes lined up on the cardio floor", image: "images/gallery-4.jpg", position: "center 55%" },
+    { label: "Boxing corner", alt: "Rack of medicine balls, lifting belts, bumper plates and ergometers in the conditioning bay", image: "images/gallery-5.jpg", position: "center 50%" },
+    { label: "Locker rooms", alt: "Athlete focusing before a lift on the strength floor", image: "images/gallery-6.jpg", position: "center 20%" },
   ],
 
   // ---------- Testimonials (demo content) ----------

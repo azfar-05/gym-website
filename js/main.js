@@ -48,9 +48,10 @@
 
   // Real photo if a path is set in config, otherwise a labelled gradient
   // placeholder so the layout still looks finished.
-  function media(image, alt, label) {
+  function media(image, alt, label, position) {
     if (image) {
-      return `<img src="${esc(image)}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
+      const pos = position ? ` style="object-position:${esc(position)}"` : "";
+      return `<img src="${esc(image)}" alt="${esc(alt)}"${pos} loading="lazy" decoding="async" />`;
     }
     return `<div class="placeholder" role="img" aria-label="${esc(alt)} (photo coming soon)">
               <span class="placeholder__label">${esc(label)}</span>
@@ -96,6 +97,7 @@
     if (h.image) {
       const bg = $("[data-hero-bg]");
       bg.style.backgroundImage = `url("${h.image}")`;
+      if (h.imagePosition) bg.style.backgroundPosition = h.imagePosition;
       bg.classList.add("has-image");
     }
   }
@@ -198,7 +200,7 @@
     $("[data-trainers]").innerHTML = C.trainers
       .map(
         (t) => `<article class="card trainer reveal">
-          <div class="media">${media(t.image, `${t.name}, ${t.role}`, "Trainer photo")}</div>
+          <div class="media">${media(t.image, t.imageAlt || `${t.name}, ${t.role}`, "Trainer photo", t.imagePosition)}</div>
           <div class="trainer__body">
             <h3 class="trainer__name">${esc(t.name)}</h3>
             <p class="trainer__role">${esc(t.role)}</p>
@@ -215,7 +217,7 @@
   function renderGallery() {
     $("[data-gallery]").innerHTML = C.gallery
       .map(
-        (g) => `<figure class="media gallery__item reveal">${media(g.image, g.alt, g.label)}</figure>`
+        (g) => `<figure class="media gallery__item reveal">${media(g.image, g.alt, g.label, g.position)}</figure>`
       )
       .join("");
   }

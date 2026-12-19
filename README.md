@@ -45,18 +45,18 @@ Every photo is optional. If a path is left as `""`, a styled orange-gradient
 placeholder with a label is shown instead. Drop the file into `images/` and set
 the path in `js/config.js`.
 
-| Slot | Config field | Suggested file | Suggested size |
+| Slot | Config field | Current file | Size |
 | --- | --- | --- | --- |
-| Hero background | `hero.image` | `images/hero.jpg` | 1920 × 1080, landscape |
-| Trainer 1 | `trainers[0].image` | `images/trainer-1.jpg` | 800 × 680 |
-| Trainer 2 | `trainers[1].image` | `images/trainer-2.jpg` | 800 × 680 |
-| Trainer 3 | `trainers[2].image` | `images/trainer-3.jpg` | 800 × 680 |
-| Gallery 1 – Free weights floor (tall on desktop) | `gallery[0].image` | `images/gallery-1.jpg` | 800 × 1000, portrait |
-| Gallery 2 – Squat racks | `gallery[1].image` | `images/gallery-2.jpg` | 800 × 800 |
-| Gallery 3 – Group class studio | `gallery[2].image` | `images/gallery-3.jpg` | 800 × 800 |
-| Gallery 4 – Cardio zone | `gallery[3].image` | `images/gallery-4.jpg` | 800 × 800 |
-| Gallery 5 – Boxing corner (wide on desktop) | `gallery[4].image` | `images/gallery-5.jpg` | 1200 × 600, landscape |
-| Gallery 6 – Locker rooms | `gallery[5].image` | `images/gallery-6.jpg` | 800 × 800 |
+| Hero background | `hero.image` | `images/hero.jpg` | 257 KB (1400 × 932) |
+| Trainer 1 (Rohan Shetty) | `trainers[0].image` | `images/trainer-1.jpg` | 82 KB (800 × 1000) |
+| Trainer 2 (Sneha D'Souza) | `trainers[1].image` | *(placeholder — no female trainer photo yet)* | — |
+| Trainer 3 (Arjun Kamath) | `trainers[2].image` | `images/trainer-3.jpg` | 80 KB (666 × 1000) |
+| Gallery 1 – Free weights floor (tall on desktop) | `gallery[0].image` | `images/gallery-1.jpg` | 100 KB (733 × 1100) |
+| Gallery 2 – Squat racks | `gallery[1].image` | `images/gallery-2.jpg` | 261 KB (867 × 1100) |
+| Gallery 3 – Group class studio | `gallery[2].image` | `images/gallery-3.jpg` | 184 KB (933 × 1400) |
+| Gallery 4 – Cardio zone | `gallery[3].image` | `images/gallery-4.jpg` | 171 KB (1100 × 825) |
+| Gallery 5 – Boxing corner (wide on desktop) | `gallery[4].image` | `images/gallery-5.jpg` | 214 KB (1100 × 733) |
+| Gallery 6 – Locker rooms | `gallery[5].image` | `images/gallery-6.jpg` | 116 KB (733 × 1100) |
 
 Also update each gallery item's `alt` text to describe the real photo.
 Compress photos (e.g. squoosh.app) to under ~300 KB each to keep the site fast.
