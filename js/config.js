@@ -22,8 +22,9 @@ const CONFIG = {
     logoText: ["Iron", "Forge"],
     tagline: "Strength training & group classes in Mangaluru",
     city: "Mangaluru",
+    pageTitle: "Gym Website Demo | Zyke Dev",
     metaDescription:
-      "Iron Forge Fitness — strength training, group classes and personal coaching in Mangaluru. Book a free trial class on WhatsApp.",
+      "Demo gym website with membership plans, class timetable, trainers and free-trial booking on WhatsApp. Built by Zyke Dev.",
   },
 
   // ---------- Colours (dark theme + one accent) ----------

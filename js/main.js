@@ -67,7 +67,7 @@
     root.setProperty("--bg", C.theme.background);
     root.setProperty("--surface", C.theme.surface);
 
-    document.title = C.gym.name + " | " + C.gym.tagline;
+    document.title = C.gym.pageTitle || (C.gym.name + " | " + C.gym.tagline);
     $('meta[name="description"]').setAttribute("content", C.gym.metaDescription);
     $('meta[name="theme-color"]').setAttribute("content", C.theme.background);
   }
